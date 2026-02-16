@@ -1,0 +1,16 @@
+package es.fplumara.dam1.prestamos.model;
+
+import java.time.LocalDate;
+
+public class Prestamo {
+    String id;
+    String idMaterial;
+    String profesor;
+    LocalDate fecha;
+
+    public String getId(){
+        return id;
+    }
+
+
+}
