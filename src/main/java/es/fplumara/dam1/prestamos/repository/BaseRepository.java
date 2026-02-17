@@ -27,5 +27,6 @@ public class BaseRepository <T extends Identificable> implements Repository<T> {
     @Override
     public void save(Identificable elemento) {
 
+
     }
 }
